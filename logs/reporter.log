@@ -1,0 +1,6 @@
+2025-11-26 17:34:09,045 - report - INFO - [20251126]Operations Plantilla Se ha iniciado la construcción del reporte
+2025-11-26 17:34:09,046 - report - INFO - [20251126]Operations Plantilla Iniciando reporte en XLSX
+2025-11-26 17:34:13,122 - report - INFO - Operations Plantilla [0] Se ha escrito sobre la hoja Hoja 1
+2025-11-26 17:34:17,567 - report - INFO - [20251126]Operations Plantilla Se ha finalizado el reporte
+2025-11-26 17:34:17,567 - report - INFO - Operations Plantilla Se ha iniciado el proceso para enviar el correo
+2025-11-26 17:34:21,818 - report - INFO - Operations Plantilla El correo ha sido enviado correctamente

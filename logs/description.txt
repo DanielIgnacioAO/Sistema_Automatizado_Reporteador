@@ -1,0 +1,1 @@
+Aqui se regeneraran los logs de cada .py ejecutado, solo en linux
